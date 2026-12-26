@@ -1,6 +1,7 @@
 # currecny_converter
 
 A new Flutter project.
+Sample learning application.
 
 ## Getting Started
 
