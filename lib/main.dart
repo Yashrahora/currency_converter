@@ -1,7 +1,24 @@
+import 'package:currecny_converter/currency_converter_material_page.dart';
 import 'package:flutter/material.dart';
 
 void main() {
-  runApp(
-    Text('HELLO MY FRIENDS HOW ARE YOU', textDirection: TextDirection.ltr),
-  );
+  runApp(const MyApp());
+}
+
+/* types of Widgets 
+   Stateless Widget
+   Stateful Widget
+
+   State 
+   Material Design 
+   Cupertino Design
+ */
+class MyApp extends StatelessWidget {
+  const MyApp({super.key});
+  @override
+  Widget build(BuildContext context) {
+    return const MaterialApp(
+      home: CurrencyConverterMaterialPage(),
+    );
+  }
 }
